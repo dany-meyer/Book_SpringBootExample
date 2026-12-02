@@ -30,7 +30,13 @@ Web-Site mit einfacher Integration von post und get-Requests
 ## in-memory Datenbank ## 
 - es ist eine H2-in-Memory-DB konfiguriert (siehe src/main/resources/application.properties)
 - ist bei jedem Neustart geleert
-- web-Konsole erreichbar über: http://localhost:8080/h2-console
+- web-Konsole erreichbar über: http://localhost:8080/h2-console (nur solange die Anwendung läuft)
+- Anmeldung in der Konsole – die vorgeschlagene URL `jdbc:h2:~/test` ersetzen:
+  - JDBC URL: `jdbc:h2:mem:demo`
+  - User Name: `sa`
+  - Password: leer lassen
+- nach „Connect“ links die Tabelle BOOK; Inhalt anzeigen mit `SELECT * FROM BOOK`
+- Tipp: mit „Save“ die Einstellung speichern, dann muss die URL nicht jedes Mal neu eingegeben werden
 
 ## Docker
 
